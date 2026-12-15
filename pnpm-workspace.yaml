@@ -5,4 +5,7 @@ onlyBuiltDependencies:
 
 # The security gate
 minimumReleaseAge: 20160
+minimumReleaseAgeExclude:
+  - '@grafana/faro-bundlers-shared@0.13.3'
+  - '@grafana/faro-rollup-plugin@0.13.3'
 
